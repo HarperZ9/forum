@@ -1,7 +1,14 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/art/hero-dark.svg">
-  <img src="docs/art/hero-light.svg" alt="forum: Route a request, run it in waves, keep a record you can re-check. Routes leave a bright core and branch through three arcs of agents, with a gate drawn across the second arc. A chain of small linked squares, the ledger, runs along the outer edge." width="100%">
-</picture>
+<p align="center">
+  <a href="https://harperz9.github.io/">
+    <img src="docs/media/banner-forum.svg" alt="forum: Multi-agent wave orchestration with verifiable step-by-step records." width="100%">
+  </a>
+</p>
+
+<p align="center">
+  Part of the <a href="https://harperz9.github.io/">HarperZ9 five-flagship ecosystem</a> |
+  Flagship: <a href="https://github.com/HarperZ9/flywheel">The Flywheel</a> |
+  <a href="docs/media/ecosystem-plate.svg">Ecosystem architecture plate</a>
+</p>
 
 # forum
 
