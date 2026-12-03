@@ -26,7 +26,7 @@ Forum suits developers who run agent pipelines on their own machine or server an
 
 The PyPI package is `forum-engine`. The name `forum` on PyPI belongs to an unrelated project. `forum-engine 1.17.0` is the current source version, published on [PyPI](https://pypi.org/project/forum-engine/1.17.0/) and [GitHub Releases](https://github.com/HarperZ9/forum/releases/tag/v1.17.0).
 
-[Project Telos](https://harperz9.github.io) | [gather](https://github.com/HarperZ9/gather) | [crucible](https://github.com/HarperZ9/crucible) | [index](https://github.com/HarperZ9/index) | [forum](https://github.com/HarperZ9/forum) | [telos](https://github.com/HarperZ9/telos) | [learn](https://github.com/HarperZ9/learn) | [emet](https://github.com/HarperZ9/emet) | [buildlang](https://github.com/HarperZ9/buildlang)
+[Sovereign Epistemics Stack](https://harperz9.github.io) | [gather](https://github.com/HarperZ9/gather) | [crucible](https://github.com/HarperZ9/crucible) | [index](https://github.com/HarperZ9/index) | [forum](https://github.com/HarperZ9/forum) | [telos](https://github.com/HarperZ9/telos) | [learn](https://github.com/HarperZ9/learn) | [emet](https://github.com/HarperZ9/emet) | [buildlang](https://github.com/HarperZ9/buildlang)
 
 ## Install and quickstart
 
@@ -283,7 +283,7 @@ release history. CI runs the full test suite and ruff on every push.
 - [docs/ENTERPRISE-READINESS.md](docs/ENTERPRISE-READINESS.md): context envelopes, action receipts, and host-neutral operation.
 - [SECURITY.md](SECURITY.md): the trust model, the no-shell guarantee, and sandboxing.
 
-Peer projects in Project Telos compose through clean seams: [index](https://github.com/HarperZ9/index) supplies organized context through the `ContextProvider` seam, and [crucible](https://github.com/HarperZ9/crucible) can check answers through the `VerifierProvider` seam. Both default to no-ops, so forum stands alone.
+Peer projects in the Sovereign Epistemics Stack compose through clean seams: [index](https://github.com/HarperZ9/index) supplies organized context through the `ContextProvider` seam, and [crucible](https://github.com/HarperZ9/crucible) can check answers through the `VerifierProvider` seam. Both default to no-ops, so forum stands alone.
 
 ## Why it matters
 
@@ -314,7 +314,7 @@ The long form of this belief: [The Unbundling](https://github.com/HarperZ9/flywh
 
 
 
-Built by **[Zain Dana Harper](https://harperz9.github.io)** in Seattle: evidence-first tools that leave a re-checkable artifact behind. The full workbench is at [Project Telos](https://harperz9.github.io).
+Built by **[Zain Dana Harper](https://harperz9.github.io)** in Seattle: evidence-first tools that leave a re-checkable artifact behind. The full workbench is at [Sovereign Epistemics Stack](https://harperz9.github.io).
 
 The current published release is `forum-engine 1.17.0`.
 
